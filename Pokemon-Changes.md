@@ -1,4 +1,4 @@
-### 165 Ledyba ![Ledyba](https://github.com/FNCRNG/Pokemon-Red-Tales-from-the-Islands/blob/main/Graphics/Icons/icon165.png)
+# 165 Ledyba ![Ledyba](https://github.com/FNCRNG/Pokemon-Red-Tales-from-the-Islands/blob/main/Graphics/Icons/icon165.png)
 #### BST Changes
 - ATK  20 -> 50
 - SATK 40 -> 25
@@ -8,7 +8,7 @@
 #### Ability Changes
 - Early bird and rattled have swapped ability positions (rattled is no longer a hidden ability)
 
-### 166 Ledian ![Ledian](https://github.com/FNCRNG/Pokemon-Red-Tales-from-the-Islands/blob/main/Graphics/Icons/icon166.png)
+# 166 Ledian ![Ledian](https://github.com/FNCRNG/Pokemon-Red-Tales-from-the-Islands/blob/main/Graphics/Icons/icon166.png)
 
 #### BST Changes
 - ATK  35 -> 70
